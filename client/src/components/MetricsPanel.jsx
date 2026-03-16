@@ -20,10 +20,12 @@ const RADAR_DATA = {
 
 const EMOTIONS = [
   { id: "joy", name: "Joy", color: "bg-yellow-400", text: "text-yellow-400" },
-  { id: "sad", name: "Sadness", color: "bg-blue-500", text: "text-blue-500" },
-  { id: "ang", name: "Anger", color: "bg-red-500", text: "text-red-500" },
-  { id: "fea", name: "Fear", color: "bg-purple-500", text: "text-purple-500" },
-  { id: "sha", name: "Shame", color: "bg-pink-500", text: "text-pink-500" },
+  { id: "sadness", name: "Sadness", color: "bg-blue-500", text: "text-blue-500" },
+  { id: "anger", name: "Anger", color: "bg-red-500", text: "text-red-500" },
+  { id: "fear", name: "Fear", color: "bg-purple-500", text: "text-purple-500" },
+  { id: "shame", name: "Shame", color: "bg-pink-500", text: "text-pink-500" },
+  { id: "disgust", name: "Disgust", color: "bg-emerald-500", text: "text-emerald-500" },
+  { id: "guilt", name: "Guilt", color: "bg-orange-500", text: "text-orange-500" },
 ];
 
 export default function MetricsPanel({ status, result }) {
@@ -65,7 +67,7 @@ export default function MetricsPanel({ status, result }) {
         {/* Linear Distribution Bars */}
         <div className="space-y-4">
           {EMOTIONS.map((emo) => {
-            const score = scores[emo.id === 'sad' ? 'sadness' : emo.id === 'ang' ? 'anger' : emo.id === 'fea' ? 'fear' : emo.id === 'sha' ? 'shame' : emo.id] || 0;
+            const score = scores[emo.id] || 0;
             const pct = (score * 100).toFixed(1);
             const isHovered = hoveredRow === emo.id;
 
