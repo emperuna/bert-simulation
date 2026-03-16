@@ -1,0 +1,12 @@
+# Intel Mac (x86_64) is limited to torch 2.2.x — this is the latest available.
+# torch 2.2.x was compiled against NumPy 1.x, so numpy must be pinned to <2.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.2.2
+numpy<2.0.0
+transformers>=4.38.0,<5.0.0
+scikit-learn>=1.4.0
+pandas>=2.2.0
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.6.0

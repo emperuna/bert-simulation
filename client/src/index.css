@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+/* ── Custom Utilities (beyond Tailwind) ─────────────────────────────────── */
+:root {
+  --c-joy: #facc15;
+  --c-sadness: #3b82f6;
+  --c-anger: #ef4444;
+  --c-fear: #a855f7;
+  --c-shame: #ec4899;
+  --c-disgust: #10b981;
+  --c-guilt: #f97316;
+}
+
+.radar-transition {
+  transition: points 0.5s ease-in-out;
+}
+
+.point-pulse:hover {
+  filter: drop-shadow(0 0 8px #6467f2);
+  r: 4;
+}
+
+.highlight-row {
+  background-color: rgba(100, 103, 242, 0.1);
+  transform: translateX(4px);
+}
+
+.distribution-row {
+  transition: all 0.3s ease;
+}
+
+.tooltip {
+  visibility: hidden;
+  position: absolute;
+  z-index: 10;
+  background: #1a1d27;
+  border: 1px solid #2d313e;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  pointer-events: none;
+}

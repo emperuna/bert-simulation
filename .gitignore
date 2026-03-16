@@ -1,0 +1,42 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environment ────────────────────────────────────────────────────────
+server/venv/
+venv/
+.venv/
+env/
+
+# ── Model weights (too large for git — use Colab to regenerate) ───────────────
+data/saved_model/
+
+# ── Dataset cache (auto-fetched from HuggingFace on first run) ────────────────
+data/bert_english_cache.csv
+
+# ── Node ──────────────────────────────────────────────────────────────────────
+client/node_modules/
+client/dist/
+client/dist-ssr/
+*.local
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Editors ───────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
