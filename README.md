@@ -1,3 +1,5 @@
+<div align="center">
+
 # BERT Emotion Classifier
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -10,6 +12,8 @@
 ![Google Colab](https://img.shields.io/badge/Google_Colab-Training-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
 
 A full-stack web application that fine-tunes `bert-base-uncased` on a 7-class emotion dataset and exposes live predictions through a React UI. Training runs on Google Colab (GPU), and the saved weights are served locally by a FastAPI backend.
+
+</div>
 
 ---
 
